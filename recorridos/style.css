@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #00bfff;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.carrusel {
+  position: relative;
+  top: 0px; 
+  z-index: 1;
+  max-height: 300px;
+  overflow: hidden;
+}
+
+.carrusel .slides img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: none;
+}
+
+.carrusel .slides img:first-child {
+  display: block;
+}
+
+.lugares {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.lugar {
+  width: 30%;
+  margin-bottom: 20px;
+}
+
+.lugar img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.reserva {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.boton-reserva {
+  background-color: #ff5722;
+  color: white;
+  padding: 15px 25px;
+  font-size: 18px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.galeria {
+  padding: 20px;
+  text-align: center;
+}
+
+.galeria h3 {
+  margin-bottom: 15px;
+}
+
+.galeria .imagenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
